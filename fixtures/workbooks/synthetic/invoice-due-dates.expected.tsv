@@ -1,0 +1,66 @@
+# excel 16.0 build 20326
+# generated 2026-11-07T15:28:42
+0	Invoice!B11	f	n	30
+0	Invoice!B12	f	n	46342
+0	Invoice!B13	f	s	Monday
+0	Invoice!B14	f	n	14
+0	Invoice!B15	f	s	Overdue
+0	Invoice!B16	f	n	1
+0	Invoice!B17	f	n	192.75
+0	Invoice!B18	f	n	13042.75
+0	Invoice!B19	f	n	0
+0	Invoice!B20	f	s	Q4 2026
+0	Invoice!B21	f	n	47
+0	Invoice!B22	f	n	0.0821917808219178
+0	Invoice!B23	f	n	16
+0	Invoice!B24	f	n	1
+0	Invoice!B25	f	n	30
+0	Invoice!B26	f	n	46434
+1	Invoice!B11	f	n	10
+1	Invoice!B12	f	n	46356
+1	Invoice!B13	f	s	Monday
+1	Invoice!B14	f	n	1
+1	Invoice!B15	f	s	Overdue
+1	Invoice!B16	f	n	1
+1	Invoice!B17	f	n	19.6
+1	Invoice!B18	f	n	999.6
+1	Invoice!B19	f	n	0
+1	Invoice!B20	f	s	Q4 2026
+1	Invoice!B21	f	n	49
+1	Invoice!B22	f	n	0.0273972602739726
+1	Invoice!B23	f	n	30
+1	Invoice!B24	f	n	1
+1	Invoice!B25	f	n	30
+1	Invoice!B26	f	n	46446
+2	Invoice!B11	f	n	15
+2	Invoice!B12	f	n	46394
+2	Invoice!B13	f	s	Thursday
+2	Invoice!B14	f	n	13
+2	Invoice!B15	f	s	Overdue
+2	Invoice!B16	f	n	1
+2	Invoice!B17	f	n	452
+2	Invoice!B18	f	n	45652
+2	Invoice!B19	f	n	0
+2	Invoice!B20	f	s	Q1 2027
+2	Invoice!B21	f	n	1
+2	Invoice!B22	f	n	0.063013698630136991
+2	Invoice!B23	f	n	7
+2	Invoice!B24	f	n	4
+2	Invoice!B25	f	n	31
+2	Invoice!B26	f	n	46484
+3	Invoice!B11	f	n	60
+3	Invoice!B12	f	n	46206
+3	Invoice!B13	f	s	Friday
+3	Invoice!B14	f	n	181
+3	Invoice!B15	f	s	Seriously overdue
+3	Invoice!B16	f	n	6
+3	Invoice!B17	f	n	198.95
+3	Invoice!B18	f	n	2409.45
+3	Invoice!B19	f	n	0
+3	Invoice!B20	f	s	Q3 2026
+3	Invoice!B21	f	n	27
+3	Invoice!B22	f	n	0.16438356164383561
+3	Invoice!B23	f	n	3
+3	Invoice!B24	f	n	5
+3	Invoice!B25	f	n	31
+3	Invoice!B26	f	n	46298

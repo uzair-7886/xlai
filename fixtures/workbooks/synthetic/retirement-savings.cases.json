@@ -1,0 +1,80 @@
+{
+  "id": "retirement-savings",
+  "title": "Retirement savings projection",
+  "vertical": "finance",
+  "source": "spec",
+  "inputs": [
+    "Retirement!B3",
+    "Retirement!B4",
+    "Retirement!B5",
+    "Retirement!B6",
+    "Retirement!B7",
+    "Retirement!B8",
+    "Retirement!B9",
+    "Retirement!B10",
+    "Retirement!B11"
+  ],
+  "cases": [
+    {
+      "Retirement!B3": 25,
+      "Retirement!B4": 67,
+      "Retirement!B5": 5000,
+      "Retirement!B6": 400,
+      "Retirement!B7": 1,
+      "Retirement!B8": 0.07,
+      "Retirement!B9": 0.03,
+      "Retirement!B10": 30,
+      "Retirement!B11": 4000
+    },
+    {
+      "Retirement!B3": 52,
+      "Retirement!B4": 62,
+      "Retirement!B5": 410000,
+      "Retirement!B6": 2000,
+      "Retirement!B7": 0,
+      "Retirement!B8": 0.05,
+      "Retirement!B9": 0.02,
+      "Retirement!B10": 25,
+      "Retirement!B11": 7500
+    },
+    {
+      "Retirement!B3": 45,
+      "Retirement!B4": 70,
+      "Retirement!B5": 120000,
+      "Retirement!B6": 1200,
+      "Retirement!B7": 0.25,
+      "Retirement!B8": 0.06,
+      "Retirement!B9": 0.025,
+      "Retirement!B10": 20,
+      "Retirement!B11": 3000
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Retirement!B3",
+      "Retirement!B4",
+      "Retirement!B5",
+      "Retirement!B6",
+      "Retirement!B7",
+      "Retirement!B8",
+      "Retirement!B9",
+      "Retirement!B10",
+      "Retirement!B11"
+    ],
+    "outputs": [
+      "Retirement!B14",
+      "Retirement!B15",
+      "Retirement!B16",
+      "Retirement!B17",
+      "Retirement!B18",
+      "Retirement!B19",
+      "Retirement!B20",
+      "Retirement!B21",
+      "Retirement!B22",
+      "Retirement!B23",
+      "Retirement!B24",
+      "Retirement!B25"
+    ],
+    "main": "Retirement!B16"
+  }
+}

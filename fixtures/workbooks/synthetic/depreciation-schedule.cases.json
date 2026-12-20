@@ -1,0 +1,53 @@
+{
+  "id": "depreciation-schedule",
+  "title": "Asset depreciation schedule (SLN / DB / DDB / SYD)",
+  "vertical": "accounting",
+  "source": "spec",
+  "inputs": [
+    "Depreciation!B3",
+    "Depreciation!B4",
+    "Depreciation!B5",
+    "Depreciation!B6",
+    "Depreciation!B7"
+  ],
+  "cases": [
+    {
+      "Depreciation!B3": 120000,
+      "Depreciation!B4": 10000,
+      "Depreciation!B5": 10,
+      "Depreciation!B6": "Straight-line",
+      "Depreciation!B7": 12
+    },
+    {
+      "Depreciation!B3": 35000,
+      "Depreciation!B4": 2500,
+      "Depreciation!B5": 5,
+      "Depreciation!B6": "Declining balance",
+      "Depreciation!B7": 7
+    },
+    {
+      "Depreciation!B3": 9000,
+      "Depreciation!B4": 0,
+      "Depreciation!B5": 3,
+      "Depreciation!B6": "Sum of years",
+      "Depreciation!B7": 12
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Depreciation!B3",
+      "Depreciation!B4",
+      "Depreciation!B5",
+      "Depreciation!B6",
+      "Depreciation!B7"
+    ],
+    "outputs": [
+      "Depreciation!B21",
+      "Depreciation!B22",
+      "Depreciation!B23",
+      "Depreciation!B24",
+      "Depreciation!B25"
+    ],
+    "main": "Depreciation!B21"
+  }
+}

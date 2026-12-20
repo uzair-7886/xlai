@@ -1,0 +1,103 @@
+{
+  "id": "investment-npv-irr",
+  "title": "Project investment appraisal (NPV / IRR / XIRR)",
+  "vertical": "finance",
+  "source": "spec",
+  "inputs": [
+    "Project!B3",
+    "Project!B4",
+    "Project!B7",
+    "Project!C7",
+    "Project!C8",
+    "Project!C9",
+    "Project!C10",
+    "Project!C11",
+    "Project!C12",
+    "Project!C13",
+    "Project!C14",
+    "Project!C15",
+    "Project!C16",
+    "Project!C17"
+  ],
+  "cases": [
+    {
+      "Project!B3": 0.12,
+      "Project!B4": 0.05,
+      "Project!B7": 45839,
+      "Project!C7": -500000,
+      "Project!C8": 20000,
+      "Project!C9": 60000,
+      "Project!C10": 90000,
+      "Project!C11": 110000,
+      "Project!C12": 120000,
+      "Project!C13": 120000,
+      "Project!C14": 115000,
+      "Project!C15": 100000,
+      "Project!C16": 90000,
+      "Project!C17": 150000
+    },
+    {
+      "Project!B3": 0.07,
+      "Project!B4": 0.07,
+      "Project!B7": 46461,
+      "Project!C7": -80000,
+      "Project!C8": 15000,
+      "Project!C9": 15000,
+      "Project!C10": 15000,
+      "Project!C11": 15000,
+      "Project!C12": 15000,
+      "Project!C13": 15000,
+      "Project!C14": 15000,
+      "Project!C15": 15000,
+      "Project!C16": 15000,
+      "Project!C17": 15000
+    },
+    {
+      "Project!B3": 0.15,
+      "Project!B4": 0.08,
+      "Project!B7": 46023,
+      "Project!C7": -120000,
+      "Project!C8": -20000,
+      "Project!C9": 10000,
+      "Project!C10": 25000,
+      "Project!C11": 30000,
+      "Project!C12": 30000,
+      "Project!C13": 25000,
+      "Project!C14": 20000,
+      "Project!C15": 15000,
+      "Project!C16": 10000,
+      "Project!C17": 5000
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Project!B3",
+      "Project!B4",
+      "Project!B7",
+      "Project!C7",
+      "Project!C8",
+      "Project!C9",
+      "Project!C10",
+      "Project!C11",
+      "Project!C12",
+      "Project!C13",
+      "Project!C14",
+      "Project!C15",
+      "Project!C16",
+      "Project!C17"
+    ],
+    "outputs": [
+      "Project!B19",
+      "Project!B20",
+      "Project!B21",
+      "Project!B22",
+      "Project!B23",
+      "Project!B24",
+      "Project!B25",
+      "Project!B26",
+      "Project!B27",
+      "Project!B28"
+    ],
+    "main": "Project!B19"
+  }
+}

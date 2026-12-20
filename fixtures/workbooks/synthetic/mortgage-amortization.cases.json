@@ -1,0 +1,67 @@
+{
+  "id": "mortgage-amortization",
+  "title": "Mortgage payment calculator with 30-year schedule",
+  "vertical": "finance",
+  "source": "spec",
+  "inputs": [
+    "Calculator!B3",
+    "Calculator!B4",
+    "Calculator!B5",
+    "Calculator!B6",
+    "Calculator!B7",
+    "Calculator!B8",
+    "Calculator!B9"
+  ],
+  "cases": [
+    {
+      "Calculator!B3": 300000,
+      "Calculator!B4": 0.1,
+      "Calculator!B5": 0.055,
+      "Calculator!B6": 15,
+      "Calculator!B7": 3000,
+      "Calculator!B8": 1200,
+      "Calculator!B9": 0.006
+    },
+    {
+      "Calculator!B3": 825000,
+      "Calculator!B4": 0.25,
+      "Calculator!B5": 0.0725,
+      "Calculator!B6": 20,
+      "Calculator!B7": 9900,
+      "Calculator!B8": 2600,
+      "Calculator!B9": 0.005
+    },
+    {
+      "Calculator!B3": 150000,
+      "Calculator!B4": 0.035,
+      "Calculator!B5": 0.08,
+      "Calculator!B6": 30,
+      "Calculator!B7": 1800,
+      "Calculator!B8": 950,
+      "Calculator!B9": 0.0075
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Calculator!B3",
+      "Calculator!B4",
+      "Calculator!B5",
+      "Calculator!B6",
+      "Calculator!B7",
+      "Calculator!B8",
+      "Calculator!B9"
+    ],
+    "outputs": [
+      "Calculator!B12",
+      "Calculator!B13",
+      "Calculator!B14",
+      "Calculator!B15",
+      "Calculator!B16",
+      "Calculator!B17",
+      "Calculator!B18",
+      "Calculator!B19",
+      "Calculator!B20"
+    ],
+    "main": "Calculator!B17"
+  }
+}

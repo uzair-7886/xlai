@@ -1,0 +1,57 @@
+{
+  "id": "term-life-quote",
+  "title": "Term life insurance quote (protected sheet, hidden rate tables)",
+  "vertical": "insurance",
+  "source": "spec",
+  "inputs": [
+    "Quote!B3",
+    "Quote!B4",
+    "Quote!B5",
+    "Quote!B6",
+    "Quote!B7",
+    "Quote!B8"
+  ],
+  "cases": [
+    {
+      "Quote!B3": 29,
+      "Quote!B4": "Female",
+      "Quote!B5": "No",
+      "Quote!B6": 250000,
+      "Quote!B7": 30,
+      "Quote!B8": "Annual"
+    },
+    {
+      "Quote!B3": 57,
+      "Quote!B4": "Male",
+      "Quote!B5": "Yes",
+      "Quote!B6": 1000000,
+      "Quote!B7": 10,
+      "Quote!B8": "Quarterly"
+    },
+    {
+      "Quote!B3": 19,
+      "Quote!B4": "Male",
+      "Quote!B5": "No",
+      "Quote!B6": 50000,
+      "Quote!B7": 10,
+      "Quote!B8": "Monthly"
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Quote!B3",
+      "Quote!B4",
+      "Quote!B5",
+      "Quote!B6",
+      "Quote!B7",
+      "Quote!B8"
+    ],
+    "outputs": [
+      "Quote!B14",
+      "Quote!B15",
+      "Quote!B16",
+      "Quote!B17"
+    ],
+    "main": "Quote!B15"
+  }
+}

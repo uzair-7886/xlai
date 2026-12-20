@@ -1,0 +1,50 @@
+{
+  "id": "loan-emi",
+  "title": "Personal loan EMI calculator",
+  "vertical": "finance",
+  "source": "spec",
+  "inputs": [
+    "EMI!B3",
+    "EMI!B4",
+    "EMI!B5",
+    "EMI!B6"
+  ],
+  "cases": [
+    {
+      "EMI!B3": 5000,
+      "EMI!B4": 0.0899,
+      "EMI!B5": 12,
+      "EMI!B6": 0
+    },
+    {
+      "EMI!B3": 60000,
+      "EMI!B4": 0.155,
+      "EMI!B5": 84,
+      "EMI!B6": 0.035
+    },
+    {
+      "EMI!B3": 18500,
+      "EMI!B4": 0.2199,
+      "EMI!B5": 36,
+      "EMI!B6": 0.06
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "EMI!B3",
+      "EMI!B4",
+      "EMI!B5",
+      "EMI!B6"
+    ],
+    "outputs": [
+      "EMI!B9",
+      "EMI!B10",
+      "EMI!B11",
+      "EMI!B12",
+      "EMI!B13",
+      "EMI!B14",
+      "EMI!B15"
+    ],
+    "main": "EMI!B9"
+  }
+}

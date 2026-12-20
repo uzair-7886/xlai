@@ -1,0 +1,66 @@
+{
+  "id": "auto-insurance-premium",
+  "title": "Auto insurance premium estimator (IFS / XLOOKUP / SWITCH / CHOOSE)",
+  "vertical": "insurance",
+  "source": "spec",
+  "inputs": [
+    "Premium!B3",
+    "Premium!B4",
+    "Premium!B5",
+    "Premium!B6",
+    "Premium!B7",
+    "Premium!B8",
+    "Premium!B9",
+    "Premium!B10"
+  ],
+  "cases": [
+    {
+      "Premium!B3": 19,
+      "Premium!B4": 1,
+      "Premium!B5": 18000,
+      "Premium!B6": "Sports",
+      "Premium!B7": 22000,
+      "Premium!B8": 1,
+      "Premium!B9": 250,
+      "Premium!B10": "No"
+    },
+    {
+      "Premium!B3": 67,
+      "Premium!B4": 45,
+      "Premium!B5": 41000,
+      "Premium!B6": "Sedan",
+      "Premium!B7": 4000,
+      "Premium!B8": 0,
+      "Premium!B9": 1000,
+      "Premium!B10": "Yes"
+    },
+    {
+      "Premium!B3": 26,
+      "Premium!B4": 8,
+      "Premium!B5": 33000,
+      "Premium!B6": "Truck",
+      "Premium!B7": 15000,
+      "Premium!B8": 4,
+      "Premium!B9": 500,
+      "Premium!B10": "No"
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Premium!B3",
+      "Premium!B4",
+      "Premium!B5",
+      "Premium!B6",
+      "Premium!B7",
+      "Premium!B8",
+      "Premium!B9",
+      "Premium!B10"
+    ],
+    "outputs": [
+      "Premium!B22",
+      "Premium!B23",
+      "Premium!B24"
+    ],
+    "main": "Premium!B22"
+  }
+}

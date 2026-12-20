@@ -1,0 +1,58 @@
+# excel 16.0 build 20326
+# generated 2026-11-07T15:28:42
+0	Beam!B12	f	n	200000000000
+0	Beam!B13	f	n	8.36E-05
+0	Beam!B14	f	n	12000
+0	Beam!B15	f	s	Simply supported / Uniform
+0	Beam!B16	f	n	12.111244019138757
+0	Beam!B17	f	n	54
+0	Beam!B18	f	n	16.666666666666668
+0	Beam!B19	f	n	0.72667464114832536
+0	Beam!B20	f	s	PASS
+0	Beam!B21	f	n	5.1012827211010165
+0	Beam!B22	f	s	300 mm min depth
+0	Beam!B23	f	n	7.223236273102998
+0	Beam!B24	f	n	19.685039370078741
+0	Beam!B25	f	n	0.23130646570912083
+1	Beam!B12	f	n	200000000000
+1	Beam!B13	f	n	2.77E-05
+1	Beam!B14	f	n	8000
+1	Beam!B15	f	s	Cantilever / Point
+1	Beam!B16	f	n	7.5210589651022861
+1	Beam!B17	f	n	20
+1	Beam!B18	f	n	10.416666666666666
+1	Beam!B19	f	n	0.72202166064981954
+1	Beam!B20	f	s	PASS
+1	Beam!B21	f	s	n/a
+1	Beam!B22	f	s	125 mm min depth
+1	Beam!B23	f	n	6.7435097647284294
+1	Beam!B24	f	n	8.2020997375328086
+1	Beam!B25	f	n	0.34473578888229967
+2	Beam!B12	f	n	210000000000
+2	Beam!B13	f	n	0.000482
+2	Beam!B14	f	n	40000
+2	Beam!B15	f	s	Simply supported / Point
+2	Beam!B16	f	n	6.001778304682869
+2	Beam!B17	f	n	90
+2	Beam!B18	f	n	18.75
+2	Beam!B19	f	n	0.32009484291641965
+2	Beam!B20	f	s	PASS
+2	Beam!B21	f	s	n/a
+2	Beam!B22	f	s	450 mm min depth
+2	Beam!B23	f	n	8.0052663329727682
+2	Beam!B24	f	n	29.527559055118111
+2	Beam!B25	f	n	0.07641696945160241
+3	Beam!B12	f	n	70000000000
+3	Beam!B13	f	n	1.2E-05
+3	Beam!B14	f	n	4500
+3	Beam!B15	f	s	Cantilever / Uniform
+3	Beam!B16	f	n	54.241071428571431
+3	Beam!B17	f	n	20.25
+3	Beam!B18	f	n	8.3333333333333339
+3	Beam!B19	f	n	6.5089285714285712
+3	Beam!B20	f	s	FAIL
+3	Beam!B21	f	n	7.46870416547222
+3	Beam!B22	f	s	150 mm min depth
+3	Beam!B23	f	n	5.924279286061882
+3	Beam!B24	f	n	9.84251968503937
+3	Beam!B25	f	n	2.0709539693742278

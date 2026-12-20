@@ -1,0 +1,19 @@
+{
+  "name": "xlai-engine-spike",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Week-0 formula engine spike (gate G0). Throwaway code; see docs/09-build-plan.md.",
+  "type": "module",
+  "scripts": {
+    "corpus:specs": "node src/corpus/write-specs.mjs",
+    "corpus:build": "powershell -NoProfile -ExecutionPolicy Bypass -File excel/build-workbooks.ps1",
+    "corpus:cases": "node src/corpus/make-cases.mjs",
+    "corpus:expected": "powershell -NoProfile -ExecutionPolicy Bypass -File excel/compute-expected.ps1",
+    "spike": "node src/run.mjs"
+  },
+  "dependencies": {
+    "@ironcalc/nodejs": "0.9.1",
+    "exceljs": "4.4.0",
+    "hyperformula": "3.5.0"
+  }
+}

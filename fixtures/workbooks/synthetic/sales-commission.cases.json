@@ -1,0 +1,58 @@
+{
+  "id": "sales-commission",
+  "title": "Tiered sales commission with accelerators",
+  "vertical": "sales",
+  "source": "spec",
+  "inputs": [
+    "Commission!B3",
+    "Commission!B4",
+    "Commission!B5",
+    "Commission!B6",
+    "Commission!B7"
+  ],
+  "cases": [
+    {
+      "Commission!B3": "PRIYA NAIR",
+      "Commission!B4": 92000,
+      "Commission!B5": 120000,
+      "Commission!B6": 61000,
+      "Commission!B7": "Hardware"
+    },
+    {
+      "Commission!B3": "sam o'neil",
+      "Commission!B4": 312500,
+      "Commission!B5": 200000,
+      "Commission!B6": 30000,
+      "Commission!B7": "Services"
+    },
+    {
+      "Commission!B3": "Ana",
+      "Commission!B4": 150000,
+      "Commission!B5": 150000,
+      "Commission!B6": 25000,
+      "Commission!B7": "Software"
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Commission!B3",
+      "Commission!B4",
+      "Commission!B5",
+      "Commission!B6",
+      "Commission!B7"
+    ],
+    "outputs": [
+      "Commission!B9",
+      "Commission!B10",
+      "Commission!B11",
+      "Commission!B12",
+      "Commission!B13",
+      "Commission!B14",
+      "Commission!B15",
+      "Commission!B16",
+      "Commission!B17",
+      "Commission!B18"
+    ],
+    "main": "Commission!B14"
+  }
+}

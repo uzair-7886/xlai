@@ -1,0 +1,61 @@
+{
+  "id": "invoice-due-dates",
+  "title": "Invoice due date, overdue status and late fees (date functions)",
+  "vertical": "accounting",
+  "source": "spec",
+  "inputs": [
+    "Invoice!B3",
+    "Invoice!B4",
+    "Invoice!B5",
+    "Invoice!B6",
+    "Invoice!B7",
+    "Invoice!B8"
+  ],
+  "cases": [
+    {
+      "Invoice!B3": 46346,
+      "Invoice!B4": "EOM",
+      "Invoice!B5": 980,
+      "Invoice!B6": 46357,
+      "Invoice!B7": 0.02,
+      "Invoice!B8": "No"
+    },
+    {
+      "Invoice!B3": 46371,
+      "Invoice!B4": "Net 15",
+      "Invoice!B5": 45200,
+      "Invoice!B6": 46407,
+      "Invoice!B7": 0.01,
+      "Invoice!B8": "Yes"
+    },
+    {
+      "Invoice!B3": 46146,
+      "Invoice!B4": "Net 60",
+      "Invoice!B5": 2210.5,
+      "Invoice!B6": 46387,
+      "Invoice!B7": 0.015,
+      "Invoice!B8": "No"
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Invoice!B3",
+      "Invoice!B4",
+      "Invoice!B5",
+      "Invoice!B6",
+      "Invoice!B7",
+      "Invoice!B8"
+    ],
+    "outputs": [
+      "Invoice!B11",
+      "Invoice!B12",
+      "Invoice!B13",
+      "Invoice!B14",
+      "Invoice!B15",
+      "Invoice!B16",
+      "Invoice!B17",
+      "Invoice!B18"
+    ],
+    "main": "Invoice!B12"
+  }
+}

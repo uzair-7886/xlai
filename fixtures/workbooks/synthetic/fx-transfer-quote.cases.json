@@ -1,0 +1,59 @@
+{
+  "id": "fx-transfer-quote",
+  "title": "Money transfer quote (text functions, rounding)",
+  "vertical": "pricing",
+  "source": "spec",
+  "inputs": [
+    "Transfer!B3",
+    "Transfer!B4",
+    "Transfer!B5",
+    "Transfer!B6",
+    "Transfer!B7",
+    "Transfer!B8"
+  ],
+  "cases": [
+    {
+      "Transfer!B3": 150,
+      "Transfer!B4": "GBP",
+      "Transfer!B5": "PKR",
+      "Transfer!B6": "Express",
+      "Transfer!B7": "ali  raza",
+      "Transfer!B8": "ref-2027-12"
+    },
+    {
+      "Transfer!B3": 98000,
+      "Transfer!B4": "EUR",
+      "Transfer!B5": "AUD",
+      "Transfer!B6": "Economy",
+      "Transfer!B7": "JEAN-LUC  PICARD",
+      "Transfer!B8": "po-1999-xyz-01"
+    },
+    {
+      "Transfer!B3": 12.5,
+      "Transfer!B4": "AED",
+      "Transfer!B5": "USD",
+      "Transfer!B6": "Standard",
+      "Transfer!B7": "o brien",
+      "Transfer!B8": "a-2026-b"
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Transfer!B3",
+      "Transfer!B4",
+      "Transfer!B5",
+      "Transfer!B6",
+      "Transfer!B7",
+      "Transfer!B8"
+    ],
+    "outputs": [
+      "Transfer!B10",
+      "Transfer!B11",
+      "Transfer!B12",
+      "Transfer!B15",
+      "Transfer!B16",
+      "Transfer!B20"
+    ],
+    "main": "Transfer!B12"
+  }
+}

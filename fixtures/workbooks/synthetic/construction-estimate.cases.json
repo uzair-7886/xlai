@@ -1,0 +1,78 @@
+{
+  "id": "construction-estimate",
+  "title": "Room renovation estimate (quantities, line items, tax)",
+  "vertical": "construction",
+  "source": "spec",
+  "inputs": [
+    "Estimate!B3",
+    "Estimate!B4",
+    "Estimate!B5",
+    "Estimate!B6",
+    "Estimate!B7",
+    "Estimate!B8",
+    "Estimate!B9",
+    "Estimate!B10",
+    "Estimate!B11"
+  ],
+  "cases": [
+    {
+      "Estimate!B3": 10,
+      "Estimate!B4": 9.5,
+      "Estimate!B5": 8,
+      "Estimate!B6": 2,
+      "Estimate!B7": 1,
+      "Estimate!B8": "Carpet",
+      "Estimate!B9": 0.05,
+      "Estimate!B10": 8,
+      "Estimate!B11": 0.06
+    },
+    {
+      "Estimate!B3": 24.5,
+      "Estimate!B4": 18,
+      "Estimate!B5": 10,
+      "Estimate!B6": 5,
+      "Estimate!B7": 3,
+      "Estimate!B8": "Engineered wood",
+      "Estimate!B9": 0.12,
+      "Estimate!B10": 64,
+      "Estimate!B11": 0.0725
+    },
+    {
+      "Estimate!B3": 12,
+      "Estimate!B4": 12,
+      "Estimate!B5": 8,
+      "Estimate!B6": 1,
+      "Estimate!B7": 2,
+      "Estimate!B8": "Ceramic tile",
+      "Estimate!B9": 0.15,
+      "Estimate!B10": 20,
+      "Estimate!B11": 0
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Estimate!B3",
+      "Estimate!B4",
+      "Estimate!B5",
+      "Estimate!B6",
+      "Estimate!B7",
+      "Estimate!B8",
+      "Estimate!B9",
+      "Estimate!B10",
+      "Estimate!B11"
+    ],
+    "outputs": [
+      "Estimate!B14",
+      "Estimate!B15",
+      "Estimate!B16",
+      "Estimate!B17",
+      "Estimate!B26",
+      "Estimate!B27",
+      "Estimate!B28",
+      "Estimate!B29",
+      "Estimate!B30",
+      "Estimate!B31"
+    ],
+    "main": "Estimate!B30"
+  }
+}

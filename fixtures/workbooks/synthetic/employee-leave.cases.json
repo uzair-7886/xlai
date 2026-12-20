@@ -1,0 +1,66 @@
+{
+  "id": "employee-leave",
+  "title": "Leave request and length of service (NETWORKDAYS.INTL, DATEDIF)",
+  "vertical": "hr",
+  "source": "spec",
+  "inputs": [
+    "Service!B3",
+    "Service!B4",
+    "Service!B5",
+    "Service!B6",
+    "Service!B7",
+    "Service!B8",
+    "Service!B9"
+  ],
+  "cases": [
+    {
+      "Service!B3": 45351,
+      "Service!B4": 46332,
+      "Service!B5": 46475,
+      "Service!B6": 46486,
+      "Service!B7": "Fri-Sat",
+      "Service!B8": 22,
+      "Service!B9": 0
+    },
+    {
+      "Service!B3": 39995,
+      "Service!B4": 46568,
+      "Service!B5": 46569,
+      "Service!B6": 46598,
+      "Service!B7": "Sun only",
+      "Service!B8": 25,
+      "Service!B9": 12
+    },
+    {
+      "Service!B3": 44506,
+      "Service!B4": 46332,
+      "Service!B5": 46380,
+      "Service!B6": 46380,
+      "Service!B7": "Sat-Sun",
+      "Service!B8": 15,
+      "Service!B9": 15
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Service!B3",
+      "Service!B4",
+      "Service!B5",
+      "Service!B6",
+      "Service!B7",
+      "Service!B8",
+      "Service!B9"
+    ],
+    "outputs": [
+      "Service!B11",
+      "Service!B12",
+      "Service!B14",
+      "Service!B15",
+      "Service!B17",
+      "Service!B18",
+      "Service!B19",
+      "Service!B20"
+    ],
+    "main": "Service!B14"
+  }
+}

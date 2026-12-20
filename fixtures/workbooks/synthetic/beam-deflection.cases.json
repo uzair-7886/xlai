@@ -1,0 +1,64 @@
+{
+  "id": "beam-deflection",
+  "title": "Steel beam deflection check (engineering maths)",
+  "vertical": "engineering",
+  "source": "spec",
+  "inputs": [
+    "Beam!B3",
+    "Beam!B4",
+    "Beam!B5",
+    "Beam!B6",
+    "Beam!B7",
+    "Beam!B8",
+    "Beam!B9"
+  ],
+  "cases": [
+    {
+      "Beam!B3": "Cantilever",
+      "Beam!B4": "Point",
+      "Beam!B5": 2.5,
+      "Beam!B6": 8,
+      "Beam!B7": 200,
+      "Beam!B8": 2770,
+      "Beam!B9": 240
+    },
+    {
+      "Beam!B3": "Simply supported",
+      "Beam!B4": "Point",
+      "Beam!B5": 9,
+      "Beam!B6": 40,
+      "Beam!B7": 210,
+      "Beam!B8": 48200,
+      "Beam!B9": 480
+    },
+    {
+      "Beam!B3": "Cantilever",
+      "Beam!B4": "Uniform",
+      "Beam!B5": 3,
+      "Beam!B6": 4.5,
+      "Beam!B7": 70,
+      "Beam!B8": 1200,
+      "Beam!B9": 360
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Beam!B3",
+      "Beam!B4",
+      "Beam!B5",
+      "Beam!B6",
+      "Beam!B7",
+      "Beam!B8",
+      "Beam!B9"
+    ],
+    "outputs": [
+      "Beam!B16",
+      "Beam!B17",
+      "Beam!B18",
+      "Beam!B19",
+      "Beam!B20",
+      "Beam!B21"
+    ],
+    "main": "Beam!B16"
+  }
+}

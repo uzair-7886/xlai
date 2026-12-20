@@ -1,0 +1,70 @@
+# excel 16.0 build 20326
+# generated 2026-11-07T15:28:42
+0	Transfer!B10	f	n	0.7712
+0	Transfer!B11	f	n	20
+0	Transfer!B12	f	n	1912.57
+0	Transfer!B13	f	n	1915
+0	Transfer!B14	f	n	1910
+0	Transfer!B15	f	s	Mary O'Brien
+0	Transfer!B16	f	s	INV20260457
+0	Transfer!B17	f	s	2026
+0	Transfer!B18	f	n	11
+0	Transfer!B19	f	s	MO
+0	Transfer!B20	f	s	Send 2,500.00 USD → 1,912.57 GBP to Mary O'Brien
+0	Transfer!B21	f	b	1
+0	Transfer!B22	f	s	Fee: 20.00
+0	Transfer!B23	f	n	42
+0	Transfer!B24	f	s	00002500
+0	Transfer!B25	f	n	12
+0	Transfer!B26	f	n	1234.5
+1	Transfer!B10	f	n	364.82105809128632
+1	Transfer!B11	f	n	3.99
+1	Transfer!B12	f	n	53267.52
+1	Transfer!B13	f	n	53270
+1	Transfer!B14	f	n	53260
+1	Transfer!B15	f	s	Ali Raza
+1	Transfer!B16	f	s	REF202712
+1	Transfer!B17	f	s	2027
+1	Transfer!B18	f	n	9
+1	Transfer!B19	f	s	AR
+1	Transfer!B20	f	s	Send 150.00 GBP → 53,267.52 PKR to Ali Raza
+1	Transfer!B21	f	b	0
+1	Transfer!B22	f	s	Low fee
+1	Transfer!B23	f	n	44
+1	Transfer!B24	f	s	00000150
+1	Transfer!B25	f	n	0
+1	Transfer!B26	f	n	1234.5
+2	Transfer!B10	f	n	1.7125070106561975
+2	Transfer!B11	f	n	490
+2	Transfer!B12	f	n	166986.55
+2	Transfer!B13	f	n	166985
+2	Transfer!B14	f	n	166980
+2	Transfer!B15	f	s	Jean-Luc Picard
+2	Transfer!B16	f	s	PO1999XYZ01
+2	Transfer!B17	f	s	1999
+2	Transfer!B18	f	n	11
+2	Transfer!B19	f	s	JP
+2	Transfer!B20	f	s	Send 98,000.00 EUR → 166,986.55 AUD to Jean-Luc Picard
+2	Transfer!B21	f	b	0
+2	Transfer!B22	f	s	Fee: 490.00
+2	Transfer!B23	f	n	43
+2	Transfer!B24	f	s	00098000
+2	Transfer!B25	f	n	0
+2	Transfer!B26	f	n	1234.5
+3	Transfer!B10	f	n	0.27229407760381213
+3	Transfer!B11	f	n	3.99
+3	Transfer!B12	f	n	2.31
+3	Transfer!B13	f	n	0
+3	Transfer!B14	f	n	0
+3	Transfer!B15	f	s	O Brien
+3	Transfer!B16	f	s	A2026B
+3	Transfer!B17	f	s	2026
+3	Transfer!B18	f	n	6
+3	Transfer!B19	f	s	OB
+3	Transfer!B20	f	s	Send 12.50 AED → 2.31 USD to O Brien
+3	Transfer!B21	f	b	0
+3	Transfer!B22	f	s	Low fee
+3	Transfer!B23	f	n	40
+3	Transfer!B24	f	s	000012.5
+3	Transfer!B25	f	n	3
+3	Transfer!B26	f	n	1234.5

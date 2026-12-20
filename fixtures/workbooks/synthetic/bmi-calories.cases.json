@@ -1,0 +1,60 @@
+{
+  "id": "bmi-calories",
+  "title": "BMI and daily calories (IFS, TEXTJOIN, unit conversion)",
+  "vertical": "health",
+  "source": "spec",
+  "inputs": [
+    "Health!B3",
+    "Health!B4",
+    "Health!B5",
+    "Health!B6",
+    "Health!B7",
+    "Health!B8"
+  ],
+  "cases": [
+    {
+      "Health!B3": "Imperial",
+      "Health!B4": 154,
+      "Health!B5": 64,
+      "Health!B6": 29,
+      "Health!B7": "Female",
+      "Health!B8": "Active"
+    },
+    {
+      "Health!B3": "Metric",
+      "Health!B4": 48.5,
+      "Health!B5": 171,
+      "Health!B6": 19,
+      "Health!B7": "Female",
+      "Health!B8": "Sedentary"
+    },
+    {
+      "Health!B3": "Imperial",
+      "Health!B4": 265,
+      "Health!B5": 70,
+      "Health!B6": 61,
+      "Health!B7": "Male",
+      "Health!B8": "Light"
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Health!B3",
+      "Health!B4",
+      "Health!B5",
+      "Health!B6",
+      "Health!B7",
+      "Health!B8"
+    ],
+    "outputs": [
+      "Health!B12",
+      "Health!B13",
+      "Health!B14",
+      "Health!B15",
+      "Health!B16",
+      "Health!B17",
+      "Health!B18"
+    ],
+    "main": "Health!B12"
+  }
+}

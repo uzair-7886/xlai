@@ -1,0 +1,74 @@
+{
+  "id": "shipping-rate",
+  "title": "Parcel shipping cost (2D rate table, dimensional weight)",
+  "vertical": "logistics",
+  "source": "spec",
+  "inputs": [
+    "Shipping!B3",
+    "Shipping!B4",
+    "Shipping!B5",
+    "Shipping!B6",
+    "Shipping!B7",
+    "Shipping!B8",
+    "Shipping!B9",
+    "Shipping!B10"
+  ],
+  "cases": [
+    {
+      "Shipping!B3": 1.2,
+      "Shipping!B4": 8,
+      "Shipping!B5": 6,
+      "Shipping!B6": 4,
+      "Shipping!B7": 2,
+      "Shipping!B8": "Overnight",
+      "Shipping!B9": "No",
+      "Shipping!B10": 50
+    },
+    {
+      "Shipping!B3": 64,
+      "Shipping!B4": 50,
+      "Shipping!B5": 20,
+      "Shipping!B6": 20,
+      "Shipping!B7": 8,
+      "Shipping!B8": "Ground",
+      "Shipping!B9": "Yes",
+      "Shipping!B10": 2500
+    },
+    {
+      "Shipping!B3": 3.5,
+      "Shipping!B4": 30,
+      "Shipping!B5": 24,
+      "Shipping!B6": 18,
+      "Shipping!B7": 4,
+      "Shipping!B8": "2-Day",
+      "Shipping!B9": "No",
+      "Shipping!B10": 101
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Shipping!B3",
+      "Shipping!B4",
+      "Shipping!B5",
+      "Shipping!B6",
+      "Shipping!B7",
+      "Shipping!B8",
+      "Shipping!B9",
+      "Shipping!B10"
+    ],
+    "outputs": [
+      "Shipping!B12",
+      "Shipping!B13",
+      "Shipping!B14",
+      "Shipping!B15",
+      "Shipping!B16",
+      "Shipping!B17",
+      "Shipping!B18",
+      "Shipping!B19",
+      "Shipping!B20",
+      "Shipping!B21",
+      "Shipping!B22"
+    ],
+    "main": "Shipping!B21"
+  }
+}

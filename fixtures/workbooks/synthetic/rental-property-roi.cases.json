@@ -1,0 +1,102 @@
+{
+  "id": "rental-property-roi",
+  "title": "Rental property cash flow and returns",
+  "vertical": "real-estate",
+  "source": "spec",
+  "inputs": [
+    "Rental!B3",
+    "Rental!B4",
+    "Rental!B5",
+    "Rental!B6",
+    "Rental!B7",
+    "Rental!B8",
+    "Rental!B9",
+    "Rental!B10",
+    "Rental!B11",
+    "Rental!B12",
+    "Rental!B13",
+    "Rental!B14",
+    "Rental!B15"
+  ],
+  "cases": [
+    {
+      "Rental!B3": 180000,
+      "Rental!B4": 0.025,
+      "Rental!B5": 25000,
+      "Rental!B6": 1850,
+      "Rental!B7": 0.05,
+      "Rental!B8": 2100,
+      "Rental!B9": 900,
+      "Rental!B10": 0.1,
+      "Rental!B11": 0,
+      "Rental!B12": 0,
+      "Rental!B13": 0.2,
+      "Rental!B14": 0.0675,
+      "Rental!B15": 30
+    },
+    {
+      "Rental!B3": 550000,
+      "Rental!B4": 0.03,
+      "Rental!B5": 0,
+      "Rental!B6": 3900,
+      "Rental!B7": 0.04,
+      "Rental!B8": 7800,
+      "Rental!B9": 2400,
+      "Rental!B10": 0.05,
+      "Rental!B11": 0.08,
+      "Rental!B12": 350,
+      "Rental!B13": 1,
+      "Rental!B14": 0.07,
+      "Rental!B15": 30
+    },
+    {
+      "Rental!B3": 410000,
+      "Rental!B4": 0.035,
+      "Rental!B5": 5000,
+      "Rental!B6": 2600,
+      "Rental!B7": 0.08,
+      "Rental!B8": 6100,
+      "Rental!B9": 1700,
+      "Rental!B10": 0.08,
+      "Rental!B11": 0.1,
+      "Rental!B12": 120,
+      "Rental!B13": 0.2,
+      "Rental!B14": 0.0775,
+      "Rental!B15": 15
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Rental!B3",
+      "Rental!B4",
+      "Rental!B5",
+      "Rental!B6",
+      "Rental!B7",
+      "Rental!B8",
+      "Rental!B9",
+      "Rental!B10",
+      "Rental!B11",
+      "Rental!B12",
+      "Rental!B13",
+      "Rental!B14",
+      "Rental!B15"
+    ],
+    "outputs": [
+      "Rental!B18",
+      "Rental!B19",
+      "Rental!B20",
+      "Rental!B21",
+      "Rental!B22",
+      "Rental!B23",
+      "Rental!B24",
+      "Rental!B25",
+      "Rental!B26",
+      "Rental!B27",
+      "Rental!B28",
+      "Rental!B29",
+      "Rental!B30",
+      "Rental!B31"
+    ],
+    "main": "Rental!B26"
+  }
+}

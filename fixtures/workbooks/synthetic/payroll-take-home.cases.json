@@ -1,0 +1,65 @@
+{
+  "id": "payroll-take-home",
+  "title": "Take-home pay with progressive tax brackets (SUMPRODUCT)",
+  "vertical": "accounting",
+  "source": "spec",
+  "inputs": [
+    "Paycheck!B3",
+    "Paycheck!B4",
+    "Paycheck!B5",
+    "Paycheck!B6",
+    "Paycheck!B7",
+    "Paycheck!B8"
+  ],
+  "cases": [
+    {
+      "Paycheck!B3": 42000,
+      "Paycheck!B4": "Single",
+      "Paycheck!B5": 0.03,
+      "Paycheck!B6": 95,
+      "Paycheck!B7": 24,
+      "Paycheck!B8": 0.0307
+    },
+    {
+      "Paycheck!B3": 265000,
+      "Paycheck!B4": "Married",
+      "Paycheck!B5": 0.1,
+      "Paycheck!B6": 610,
+      "Paycheck!B7": 12,
+      "Paycheck!B8": 0.0575
+    },
+    {
+      "Paycheck!B3": 720000,
+      "Paycheck!B4": "Single",
+      "Paycheck!B5": 0,
+      "Paycheck!B6": 0,
+      "Paycheck!B7": 52,
+      "Paycheck!B8": 0.093
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Paycheck!B3",
+      "Paycheck!B4",
+      "Paycheck!B5",
+      "Paycheck!B6",
+      "Paycheck!B7",
+      "Paycheck!B8"
+    ],
+    "outputs": [
+      "Paycheck!B11",
+      "Paycheck!B12",
+      "Paycheck!B13",
+      "Paycheck!B14",
+      "Paycheck!B15",
+      "Paycheck!B16",
+      "Paycheck!B17",
+      "Paycheck!B18",
+      "Paycheck!B19",
+      "Paycheck!B20",
+      "Paycheck!B21",
+      "Paycheck!B22"
+    ],
+    "main": "Paycheck!B20"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "break-even",
+  "title": "Break-even and price sensitivity",
+  "vertical": "business",
+  "source": "spec",
+  "inputs": [
+    "BreakEven!B3",
+    "BreakEven!B4",
+    "BreakEven!B5",
+    "BreakEven!B6",
+    "BreakEven!B7"
+  ],
+  "cases": [
+    {
+      "BreakEven!B3": 4500,
+      "BreakEven!B4": 12,
+      "BreakEven!B5": 7.25,
+      "BreakEven!B6": 1000,
+      "BreakEven!B7": 900
+    },
+    {
+      "BreakEven!B3": 52000,
+      "BreakEven!B4": 199,
+      "BreakEven!B5": 120,
+      "BreakEven!B6": 15000,
+      "BreakEven!B7": 600
+    },
+    {
+      "BreakEven!B3": 9000,
+      "BreakEven!B4": 20,
+      "BreakEven!B5": 21,
+      "BreakEven!B6": 2000,
+      "BreakEven!B7": 500
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "BreakEven!B3",
+      "BreakEven!B4",
+      "BreakEven!B5",
+      "BreakEven!B6",
+      "BreakEven!B7"
+    ],
+    "outputs": [
+      "BreakEven!B10",
+      "BreakEven!B11",
+      "BreakEven!B12",
+      "BreakEven!B13",
+      "BreakEven!B14",
+      "BreakEven!B15",
+      "BreakEven!B16",
+      "BreakEven!B17"
+    ],
+    "main": "BreakEven!B12"
+  }
+}

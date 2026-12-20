@@ -1,0 +1,49 @@
+{
+  "id": "sales-dashboard-dynamic",
+  "title": "Sales stats with dynamic arrays (FILTER / SORT / UNIQUE / TAKE / LET)",
+  "vertical": "analytics",
+  "source": "spec",
+  "inputs": [
+    "Dashboard!B3",
+    "Dashboard!B4",
+    "Dashboard!B5"
+  ],
+  "cases": [
+    {
+      "Dashboard!B3": "North",
+      "Dashboard!B4": 50,
+      "Dashboard!B5": 3
+    },
+    {
+      "Dashboard!B3": "East",
+      "Dashboard!B4": 5,
+      "Dashboard!B5": 10
+    },
+    {
+      "Dashboard!B3": "South",
+      "Dashboard!B4": 79,
+      "Dashboard!B5": 5
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Dashboard!B3",
+      "Dashboard!B4",
+      "Dashboard!B5"
+    ],
+    "outputs": [
+      "Dashboard!B7",
+      "Dashboard!B8",
+      "Dashboard!B9",
+      "Dashboard!B10",
+      "Dashboard!B11",
+      "Dashboard!B16",
+      "Dashboard!B17",
+      "Dashboard!B18",
+      "Dashboard!B19",
+      "Dashboard!B26",
+      "Dashboard!B29"
+    ],
+    "main": "Dashboard!B7"
+  }
+}

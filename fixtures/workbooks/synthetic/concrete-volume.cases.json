@@ -1,0 +1,73 @@
+{
+  "id": "concrete-volume",
+  "title": "Concrete slab volume, bags and cost (CONVERT, array constants)",
+  "vertical": "construction",
+  "source": "spec",
+  "inputs": [
+    "Concrete!B3",
+    "Concrete!B4",
+    "Concrete!B5",
+    "Concrete!B6",
+    "Concrete!B7",
+    "Concrete!B8",
+    "Concrete!B9",
+    "Concrete!B10"
+  ],
+  "cases": [
+    {
+      "Concrete!B3": 4,
+      "Concrete!B4": 4,
+      "Concrete!B5": 4,
+      "Concrete!B6": 6,
+      "Concrete!B7": 0.1,
+      "Concrete!B8": 60,
+      "Concrete!B9": 5.25,
+      "Concrete!B10": 190
+    },
+    {
+      "Concrete!B3": 40,
+      "Concrete!B4": 24,
+      "Concrete!B5": 6,
+      "Concrete!B6": 1,
+      "Concrete!B7": 0.05,
+      "Concrete!B8": 80,
+      "Concrete!B9": 7.1,
+      "Concrete!B10": 158
+    },
+    {
+      "Concrete!B3": 12.5,
+      "Concrete!B4": 3,
+      "Concrete!B5": 5,
+      "Concrete!B6": 2,
+      "Concrete!B7": 0.08,
+      "Concrete!B8": 40,
+      "Concrete!B9": 3.98,
+      "Concrete!B10": 175
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Concrete!B3",
+      "Concrete!B4",
+      "Concrete!B5",
+      "Concrete!B6",
+      "Concrete!B7",
+      "Concrete!B8",
+      "Concrete!B9",
+      "Concrete!B10"
+    ],
+    "outputs": [
+      "Concrete!B13",
+      "Concrete!B14",
+      "Concrete!B15",
+      "Concrete!B17",
+      "Concrete!B18",
+      "Concrete!B19",
+      "Concrete!B20",
+      "Concrete!B21",
+      "Concrete!B22",
+      "Concrete!B23"
+    ],
+    "main": "Concrete!B21"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "solar-savings",
+  "title": "Solar panel sizing, payback and 25-year savings",
+  "vertical": "energy",
+  "source": "spec",
+  "inputs": [
+    "Solar!B3",
+    "Solar!B4",
+    "Solar!B5",
+    "Solar!B6",
+    "Solar!B7",
+    "Solar!B8",
+    "Solar!B9",
+    "Solar!B10",
+    "Solar!B11"
+  ],
+  "cases": [
+    {
+      "Solar!B3": 95,
+      "Solar!B4": 0.11,
+      "Solar!B5": 3.8,
+      "Solar!B6": 350,
+      "Solar!B7": 3.4,
+      "Solar!B8": 0,
+      "Solar!B9": 0.02,
+      "Solar!B10": 0.007,
+      "Solar!B11": 0.8
+    },
+    {
+      "Solar!B3": 420,
+      "Solar!B4": 0.31,
+      "Solar!B5": 5.9,
+      "Solar!B6": 450,
+      "Solar!B7": 2.55,
+      "Solar!B8": 0.3,
+      "Solar!B9": 0.045,
+      "Solar!B10": 0.004,
+      "Solar!B11": 1
+    },
+    {
+      "Solar!B3": 210,
+      "Solar!B4": 0.19,
+      "Solar!B5": 4.6,
+      "Solar!B6": 400,
+      "Solar!B7": 2.95,
+      "Solar!B8": 0.26,
+      "Solar!B9": 0.03,
+      "Solar!B10": 0.005,
+      "Solar!B11": 0.6
+    }
+  ],
+  "detection": {
+    "inputs": [
+      "Solar!B3",
+      "Solar!B4",
+      "Solar!B5",
+      "Solar!B6",
+      "Solar!B7",
+      "Solar!B8",
+      "Solar!B9",
+      "Solar!B10",
+      "Solar!B11"
+    ],
+    "outputs": [
+      "Solar!B14",
+      "Solar!B15",
+      "Solar!B16",
+      "Solar!B17",
+      "Solar!B18",
+      "Solar!B19",
+      "Solar!B20",
+      "Solar!B21",
+      "Solar!B22",
+      "Solar!B23",
+      "Solar!B24",
+      "Solar!B25"
+    ],
+    "main": "Solar!B21"
+  }
+}
