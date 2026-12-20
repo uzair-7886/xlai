@@ -1,4 +1,4 @@
-// Deterministic input/output/label detection (docs/08 §4). Pure functions over the workbook; no AI.
+// Deterministic input/output/label detection. Pure functions over the workbook; no AI.
 import { colLetters, colNumber } from '@/lib/engine/ironcalc';
 import type { Cell, Sheet, Workbook } from '@/lib/workbook/read';
 import type { CalcConfig, Detection, FieldType, InputField, OutputField } from '@/lib/types';

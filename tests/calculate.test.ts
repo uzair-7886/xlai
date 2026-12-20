@@ -24,7 +24,7 @@ function truth(file: string) {
   return out;
 }
 
-// Known IronCalc gaps found by the spike. Files using these are expected to differ and are listed, not hidden.
+// Known IronCalc gaps. Files using these are expected to differ and are listed, not hidden.
 const KNOWN_GAPS = new Set(['sales-dashboard-dynamic', 'loan-comparison-modern']);
 
 describe('visitor calculation path vs Excel', () => {

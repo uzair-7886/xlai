@@ -2,7 +2,7 @@ import type { EngineModel, CellValue } from '@/lib/engine/types';
 import type { Workbook } from '@/lib/workbook/read';
 import type { MatchReport } from '@/lib/types';
 
-// Relative 1e-9 with an absolute floor of 1e-7 (spike finding 5: abs 1e-9 flags $0.00 vs $0.00).
+// Relative 1e-9 with an absolute floor of 1e-7 (an absolute 1e-9 alone flags $0.00 vs $0.00).
 export const ABS_TOL = 1e-7;
 export const REL_TOL = 1e-9;
 const MAX_LISTED = 50;

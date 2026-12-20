@@ -1,5 +1,4 @@
--- xlai schema (docs/08 §6). NOT used yet: the app runs on the local JSON store until the Supabase adapter
--- (lib/store/supabase.ts) is written. Field names map 1:1 to lib/store/types.ts.
+-- xlai Postgres schema. Field names map 1:1 to lib/store/types.ts.
 create extension if not exists citext;
 create extension if not exists pg_trgm;
 
@@ -89,7 +88,7 @@ create table support_requests (
   created_at timestamptz not null default now()
 );
 
--- Atomic per-owner monthly quota (docs/08 §6): returns a row only if still under the limit.
+-- Atomic per-owner monthly quota: returns a row only if still under the limit.
 create or replace function take_quota(p_owner uuid, p_limit integer) returns integer language sql as $$
   insert into usage_monthly (owner_id, period, runs) values (p_owner, date_trunc('month', now())::date, 1)
   on conflict (owner_id, period) do update set runs = usage_monthly.runs + 1 where usage_monthly.runs < p_limit

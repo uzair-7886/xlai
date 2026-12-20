@@ -7,7 +7,7 @@ export type Finding = { code: string; severity: Severity; message: string; where
 export type Preflight = { ok: boolean; findings: Finding[]; formulaCount: number; unsupportedFunctions: string[] };
 
 const MAX_FORMULAS = 50_000;
-// Functions the spike found IronCalc 0.9.1 gets wrong or cannot compute (see spike/README.md).
+// Functions IronCalc 0.9.1 gets wrong or cannot compute, found by testing against Excel.
 const KNOWN_WEAK: Record<string, string> = {
   GROUPBY: 'is not supported',
   PIVOTBY: 'is not supported',

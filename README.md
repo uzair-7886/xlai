@@ -1,57 +1,115 @@
 # xlai
 
-> Upload the Excel calculator you already trust and get a live, shareable web calculator in minutes. It gives the same answers as Excel (checked and shown to you), and every calculation is saved.
+Turn an Excel calculator into a live web calculator. Upload a workbook, confirm the inputs and results xlai finds, and publish it as a shareable page that gives the same answers as Excel.
 
 https://github.com/user-attachments/assets/c6bdf0c4-b4f9-40f3-80ee-28075e70ddde
 
 <p align="center"><sub>The 3-minute demo. <a href="docs/media/xlai-demo.mp4">Download it in full quality</a> (1080p, 46 MB). The example company, people and deals in it are made up.</sub></p>
 
-**Market:** global (US, UK, Canada, Australia, EU, Gulf). **Founder base:** Pakistan, receiving payouts through Paddle.
+## Features
 
-## What this folder is
+- **Upload `.xlsx`, get a calculator.** The workbook is parsed, checked and turned into a web form with no building or formula rewriting.
+- **Match Check.** Every formula is recalculated by the engine and compared with the value Excel saved in the file. The report shows exactly which cells match.
+- **Automatic field detection.** Inputs, results and labels are found with deterministic rules on the formula dependency graph plus Excel conventions: unlocked cells, data-validation lists, fill colours, adjacent labels and number formats. The owner confirms them in a 3-step review.
+- **Preflight.** Functions and patterns the engine is known to get wrong are flagged before publishing.
+- **Inspect.** A read-only sheet viewer and a formula trace showing what each cell uses and what uses it.
+- **Public calculator.** Hosted at `/c/<slug>`, mobile-friendly, branded with the owner's colour and contact details. It can be shared by link, QR code or an embed `<iframe>`.
+- **Server-side calculation.** Formulas never reach the browser. The public calculate endpoint is rate limited per IP.
+- **Saved results.** Visitors can save a result. The owner gets a searchable record of every calculation, with a reference number and CSV export.
+- **Versions.** Upload a new version of a workbook, and the review is pre-filled from the previous configuration.
+- **Accounts and billing.** Email-code and Google sign-in, plans through Paddle Billing (subscriptions synced by a signed webhook), and an admin view.
 
-Planning docs, the week-0 engine spike, and a **runnable app** (Next.js + TypeScript). **To run it: see [RUN.md](RUN.md).** It works locally with no accounts: file storage, dev sign-in, instant plan activation. Supabase, Paddle and Resend are the next things to wire (see `.env.example`).
+## How it works
+
+```
+upload ─▶ read workbook ─▶ preflight ─▶ Match Check ─▶ detect fields ─▶ review (3 steps) ─▶ publish
+                                            │                                                  │
+                                    IronCalc engine ◀──────── POST /api/c/<slug>/calculate ────┘
+```
+
+1. **Read** (`lib/workbook`): ExcelJS reads cells, formulas, cached values, styles, data validation and protection.
+2. **Calculate** (`lib/engine`): IronCalc evaluates the workbook behind a `CalcEngine` interface, so the engine can be swapped.
+3. **Verify** (`lib/match-check`): engine results are compared cell by cell with Excel's cached values, with a relative tolerance and a small absolute floor, so floating-point noise is not reported as a difference.
+4. **Detect** (`lib/detect`): pure functions over the workbook and its dependency graph propose inputs, results and labels. No AI is involved, so the same file always gives the same result.
+5. **Serve** (`app/c/[slug]`, `app/api/c/[slug]`): the published calculator posts inputs to the server, which writes them into the workbook, recalculates and returns only the result cells.
+
+## Tech stack
+
+| Area | Choice |
+|---|---|
+| App | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4 |
+| Formula engine | [IronCalc](https://github.com/ironcalc/IronCalc) (`@ironcalc/nodejs`) |
+| Workbook parsing | ExcelJS, JSZip |
+| Validation | Zod |
+| Storage | Store adapter (`lib/store`). The bundled adapter keeps a JSON database and uploaded files in a data directory. A Postgres schema is in `supabase/migrations` |
+| Billing | Paddle Billing (Paddle.js checkout, signed webhooks) |
+| Email | Resend |
+| Rate limiting | Upstash Redis, with an in-memory fallback |
+| Tests | Vitest, plus a Playwright end-to-end script |
+
+## Getting started
+
+Requires Node.js 20.9 or later.
+
+```sh
+npm install
+npm run dev          # http://localhost:3000
+```
+
+With no environment variables set, the app runs in local mode:
+
+| Service | Local mode |
+|---|---|
+| Sign-in | Email code, printed in the terminal and shown on the page |
+| Storage | JSON database and files in `./data` (set `XLAI_DATA_DIR` to change it) |
+| Billing | `/app/billing` activates a plan instantly, with no payment |
+| Email | Printed to the terminal |
+| Admin | Set `ADMIN_EMAILS=you@example.com` in `.env.local`, then sign in with that email |
+
+To try it, sign in, upload a file from `fixtures/workbooks/synthetic/` (for example `term-life-quote.xlsx`), go through the review, then publish the calculator from Billing. Its public page is `/c/<slug>`.
+
+## Configuration
+
+Copy `.env.example` to `.env.local` and fill in what you need. Every group is optional:
+
+- **Supabase:** project URL and anon key enable Google sign-in through Supabase Auth.
+- **Paddle:** API key, webhook secret, client token and price IDs. When set, Billing uses the real Paddle checkout, and `POST /api/webhooks/paddle` keeps subscriptions in sync. To test the webhook locally, expose port 3000 with a tunnel (Cloudflare Tunnel or ngrok) and point the Paddle sandbox notification destination at `https://<tunnel>/api/webhooks/paddle`.
+- **Resend:** sends sign-in codes and notifications.
+- **Upstash Redis:** shared rate limiting for the public endpoint.
+- **PostHog / Sentry:** analytics and error reporting.
+- **App:** `NEXT_PUBLIC_APP_URL`, `SESSION_SECRET` (use a long random string), `ADMIN_EMAILS`.
+
+## Testing
+
+```sh
+npm run typecheck
+npm test             # pipeline, visitor path vs Excel, Paddle signature and mapping
+```
+
+End-to-end smoke test (50 checks):
+
+```sh
+npx next build
+XLAI_DATA_DIR=./data-smoke npx next dev -p 3101
+# in another terminal
+BASE=http://localhost:3101 XLAI_DATA_DIR=./data-smoke node scripts/smoke.mjs
+```
+
+The fixtures in `fixtures/workbooks/synthetic/` are 25 calculators covering finance, insurance pricing and operations. Each was built and calculated by Excel itself, so the tests compare against real Excel answers.
+
+## Project structure
 
 | Path | What |
 |---|---|
-| `app/`, `lib/`, `components/` | The app: upload → preflight → Match Check → detection → 3-step wizard → preview/trial → plans → publish → public calculator → records. Tests in `tests/`, end-to-end script in `scripts/smoke.mjs` |
-| `supabase/migrations/` | Postgres schema, written but not yet used by the app |
-| [spike/](spike/README.md) | Week-0 formula-engine spike (gate G0): findings, how to run, how to add real files. Results: [spike-report.md](spike/spike-report.md) |
-| `fixtures/workbooks/synthetic/` | 25 self-built calculators, built and calculated by real Excel, with Excel's answers. The start of the fidelity corpus |
-| `fixtures/workbooks/private/` | Real customer files for the corpus (git-ignored, never commit) |
-
-| # | Doc | What it answers |
-|---|-----|-----------------|
-| 1 | [Market research and competitors](docs/01-market-research.md) | Who already does this, what they charge, where the gaps are |
-| 2 | [Positioning, USP and pricing](docs/02-positioning-usp-pricing.md) | Name, why someone picks us, pricing, go-to-market |
-| 3 | [Feasibility](docs/03-feasibility.md) | Can it be built, will people pay, risks, gates. Includes the verdict |
-| 4 | [Open-source building blocks](docs/04-open-source.md) | What we reuse (engines, parsers, starter kit) vs build |
-| 5 | [Tech stack](docs/05-tech-stack.md) | What to build with and why, repo layout, environments |
-| 6 | [Payments: global sales from Pakistan](docs/06-payments-pakistan.md) | Paddle as merchant of record, payout flow, tax, GDPR basics |
-| 7 | [MVP spec](docs/07-mvp-spec.md) | Exactly what v1 does and doesn't do, with acceptance criteria |
-| 8 | [Architecture and data model](docs/08-architecture.md) | Pipeline, deterministic detection rules, DB schema, API |
-| 9 | [Build plan and launch](docs/09-build-plan.md) | Week 0 + 6-week plan, launch checklist, metrics, roadmap |
-
-## One-screen summary
-
-- **Verdict: feasible. Build it as a lean, bootstrapped niche product with validation gates.** Demand is proven: SpreadsheetWeb, Molnify and EASA sell this, and freelancers charge $200–400 per conversion. Nobody serves *non-technical, older owners* with zero setup, proof of identical results, and human help. The main risk is distribution, not technology. See [03](docs/03-feasibility.md).
-- **USP:** (1) **No building.** Upload and answer 3 plain questions. (2) **Proven same answers.** A Match Check compares every formula with Excel's own saved results. (3) **Made for older owners.** Large text, a Calculate button, plain words, chat/email/bookable calls, free done-for-you setup for the first file, and records of every calculation.
-- **Deterministic, no AI in the MVP.** Inputs and outputs are detected by rules on the dependency graph plus Excel conventions (unlocked cells, dropdown lists, fill colours, adjacent labels), then confirmed by the owner. AI comes later as opt-in **xlai Assist**, behind a stub interface that's already in the code. It never touches the maths.
-- **Reuse open source:** start from the **Paddle Next.js + Supabase starter kit** (Apache-2.0). Formula engine: **IronCalc** (MIT/Apache) by default, with **Excelize** (BSD) or **HyperFormula** (commercial) as fallbacks, decided by a week-0 spike on 25 real files. **ExcelJS** (MIT) reads workbook metadata. See [04](docs/04-open-source.md).
-- **Stack:** Next.js + TypeScript, Supabase (Postgres/Auth/Storage, US-East), Vercel, Paddle Billing, Resend, PostHog, Sentry. Calculation runs **on the server**: formulas stay private and the paywall can't be bypassed.
-- **Payments:** Stripe and PayPal don't onboard Pakistani sellers. **Paddle** is merchant of record: global checkout in local currencies, VAT and sales tax handled, payouts to your Pakistani USD account. Register with PSEB for the 0.25% IT-export tax rate (verify with an advisor).
-- **Free trial, as requested:** upload, then see your calculator live in preview with its Match Check report. Using it for real (public link, saved records, unlimited calculations) needs a plan. Starting prices: **$15/mo or $144/yr** (1 calculator) and **$39/mo or $372/yr** (5 calculators).
-- **Timeline:** week 0 (Paddle application, engine spike, 10 customer conversations), then about 6 weeks to launch.
-
-## Decisions still open
-
-1. **Trial strictness:** 3 test calculations (recommended) vs view-only. See [07 §3 F7](docs/07-mvp-spec.md).
-2. **Formula engine:** the first spike run (25 self-built calculators) favours **IronCalc**. With a small workaround for an import bug, it matches Excel on 23 of 25 files; HyperFormula matches 12. Final call after the run on 25 real files. See [spike/README.md](spike/README.md) and [04 §2](docs/04-open-source.md).
-6. **Match Check tolerance:** docs/08 §5's absolute 1e-9 flags floating-point leftovers ($0.00 vs $0.00) as differences. The spike proposes an absolute floor of 1e-7. See [spike finding 5](spike/README.md).
-3. **Final prices:** test with the first 10 conversations.
-4. **Launch geography focus:** US + UK first (recommended).
-5. **Domain:** confirm `getxlai.com` at a registrar, and run a trademark check.
-
-## Research date
-
-7 November 2026. Prices and provider policies change, so re-verify Paddle's Pakistan payout terms and the engine licences before integrating.
+| `app/` | Pages and API routes: owner dashboard, review, records, billing, admin, and the public calculator |
+| `components/` | React components |
+| `lib/workbook/` | Workbook reading and preflight |
+| `lib/engine/` | `CalcEngine` interface and the IronCalc adapter |
+| `lib/match-check/` | Engine-vs-Excel comparison |
+| `lib/detect/` | Input, result and label detection |
+| `lib/store/` | Storage adapter |
+| `lib/auth/`, `lib/billing/` | Sign-in and Paddle integration |
+| `tests/` | Vitest suites |
+| `scripts/` | End-to-end smoke test and the in-app demo recorder |
+| `fixtures/workbooks/` | Test workbooks with Excel's answers |
+| `supabase/migrations/` | Postgres schema |
