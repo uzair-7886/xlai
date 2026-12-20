@@ -2,7 +2,9 @@
 
 > Upload the Excel calculator you already trust and get a live, shareable web calculator in minutes. It gives the same answers as Excel (checked and shown to you), and every calculation is saved.
 
-<p align="center"><a href="docs/media/xlai-demo.mp4"><img src="docs/media/xlai-demo-poster.jpg" width="800" alt="xlai demo video: a commercial property deal analyzer with 804 formulas becomes a live web calculator. Click to watch"></a><br><sub><b>▶ Watch the 3-minute demo</b> (1080p, 46 MB). The example company, people and deals in it are made up.</sub></p>
+https://github.com/user-attachments/assets/c6bdf0c4-b4f9-40f3-80ee-28075e70ddde
+
+<p align="center"><sub>The 3-minute demo. <a href="docs/media/xlai-demo.mp4">Download it in full quality</a> (1080p, 46 MB). The example company, people and deals in it are made up.</sub></p>
 
 **Market:** global (US, UK, Canada, Australia, EU, Gulf). **Founder base:** Pakistan, receiving payouts through Paddle.
 
