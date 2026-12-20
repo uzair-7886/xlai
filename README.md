@@ -5,7 +5,6 @@
 <p align="center"><a href="docs/media/xlai-demo.mp4"><img src="docs/media/xlai-demo-poster.jpg" width="800" alt="xlai demo video: a commercial property deal analyzer with 804 formulas becomes a live web calculator. Click to watch"></a><br><sub><b>▶ Watch the 3-minute demo</b> (1080p, 46 MB). The example company, people and deals in it are made up.</sub></p>
 
 **Market:** global (US, UK, Canada, Australia, EU, Gulf). **Founder base:** Pakistan, receiving payouts through Paddle.
-**Domain plan:** `getxlai.com` (the bare `xlai.com/.ai/.app/.io` are already registered). See [02 §1](docs/02-positioning-usp-pricing.md).
 
 ## What this folder is
 
